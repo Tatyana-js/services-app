@@ -30,5 +30,5 @@ npm run preview
 - React 18
 - TypeScript
 - Vite
-- CSS (mobile-first подход)
+
 
