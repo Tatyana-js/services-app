@@ -1,0 +1,68 @@
+@use "../../styles/mixins.scss" as *;
+@use "../../styles/variables.scss" as *;
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 0 ;
+}
+.title {
+  @include fonts("Inter", sans-serif, 600, 18px, 100%);
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.name {
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+  font-style: italic;
+}
+.quantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.minus {
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+}
+.quantity_button {
+  @include fonts("Inter", sans-serif, 500, 16px, 100%);
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+.total_sum {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+.total_sum_label {
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+}
+.total_sum_amount {
+  @include fonts("Inter", sans-serif, 600, 18px, 100%);
+  color: $accent-red;
+}
+.button {
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: $accent-red;
+  color: $primary-white;
+  border: none;
+  cursor: pointer;
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+  transition:
+    opacity 0.2s,
+    background-color 0.2s;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+

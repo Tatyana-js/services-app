@@ -1,0 +1,36 @@
+@use "./mixins.scss" as *;
+@use "./variables.scss" as *;
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: $secondary-white;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 30px;
+}
+
+@include screen(tablet_lg) {
+  .container {
+    padding-bottom: 40px;
+    padding: 0 100px;
+  }
+}
+
+@include screen(desktop) {
+  .container {
+    max-width: 1440px;
+    padding: 0 100px;
+  }
+}

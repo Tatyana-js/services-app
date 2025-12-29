@@ -1,0 +1,45 @@
+@use "../../styles/mixins.scss" as *;
+@use "../../styles/variables.scss" as *;
+
+.list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 0;
+  justify-content: center;
+}
+.card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: $primary-light-gray;
+}
+.name {
+  @include fonts("Inter", sans-serif, 600, 16px, 100%);
+  color: $accent-dark-brown;
+}
+.price {
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+}
+.button {
+  width: 100px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: $accent-gold;
+  color: $primary-white;
+  border: none;
+  cursor: pointer;
+  @include fonts("Inter", sans-serif, 400, 16px, 100%);
+}
+
+@include screen(tablet_lg) {
+  .list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}

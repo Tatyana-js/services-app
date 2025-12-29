@@ -1,0 +1,43 @@
+@use "./styles/mixins.scss" as *;
+@use "./styles/variables.scss" as *;
+
+.header {
+  width: 100%;
+  height: 80px;
+  background-color: $accent-gold;
+  color: $primary-white;
+  text-align: center;
+  padding: 30px 0;
+}
+.title {
+  @include fonts("Cormorant SC", sans-serif, 700, 25px, 100%);
+}
+.main_container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.order_placed {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: $accent-red;
+  @include fonts("Inter", sans-serif, 600, 24px, 100%);
+  margin-top: 50px;
+}
+
+@include screen(tablet) {
+  .main_container {
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+  }
+}
+
+@include screen(tablet_lg) {
+  .main_container {
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+  }
+}
